@@ -1,0 +1,42 @@
+{
+  "name": "magpie-opendesign-cn",
+  "description": "Open Design 中国站 (opendesign.cn) for magpie and OpenCode: its own device sign-in or API key, China text / image / video models, Coding Plan windows, wallet balance and reset cards. A standalone community plugin; the same provider is proposed to magpie-community/plugins in PR #2947.",
+  "version": "0.3.0",
+  "type": "module",
+  "main": "./opencode.mjs",
+  "files": [
+    "china.mjs",
+    "models-cn.mjs",
+    "video.mjs",
+    "opencode.mjs",
+    "opencode2.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "opendesign",
+    "opendesign-cn"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sryimnoob123/magpie-opendesign-cn.git"
+  },
+  "magpie": {
+    "name": "Open Design 中国站（社区独立版）",
+    "icon": "https://open-design.ai/favicon.svg",
+    "summary": {
+      "en": "Unofficial: Open Design China (opendesign.cn) as its own provider — device sign-in or API key, China text / image / video models, allowance and reset cards.",
+      "zh": "非官方：Open Design 中国站（opendesign.cn）独立 provider —— 设备码登录或 API Key，文本、图像、视频模型，额度与重置卡。"
+    }
+  },
+  "scripts": {
+    "test": "bun test"
+  },
+  "exports": {
+    ".": "./opencode2.mjs"
+  }
+}
