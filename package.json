@@ -26,7 +26,7 @@
     "url": "git+https://github.com/sryimnoob123/magpie-opendesign-cn.git"
   },
   "magpie": {
-    "name": "Open Design 中国站（社区独立版）",
+    "name": "opendesign中国站",
     "icon": "https://open-design.ai/favicon.svg",
     "summary": {
       "en": "Unofficial: Open Design China (opendesign.cn) as its own provider — device sign-in or API key, China text / image / video models, allowance and reset cards.",
